@@ -10,17 +10,17 @@
 <text x="55" y="228.5" font-size="11" text-anchor="end" fill="#6b7280">50</text>
 <line x1="65" y1="282.0" x2="876" y2="282.0" stroke="#e5e7eb"/>
 <text x="55" y="286.0" font-size="11" text-anchor="end" fill="#6b7280">0</text>
-<polyline fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" points="65.0,247.5 98.8,228.0 132.6,270.5 166.4,241.8 200.2,253.2 234.0,252.1 267.8,247.5 301.5,249.8 335.3,263.6 369.1,190.0 402.9,158.9 436.7,218.8 470.5,239.4 504.3,253.2 538.1,163.6 571.9,176.2 605.7,225.7 639.5,232.6 673.2,252.1 707.0,263.6 740.8,241.8 774.6,252.1 808.4,245.2 842.2,282.0 876.0,282.0"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" points="65.0,247.5 97.4,228.0 129.9,270.5 162.3,241.8 194.8,253.2 227.2,252.1 259.6,247.5 292.1,249.8 324.5,263.6 357.0,190.0 389.4,158.9 421.8,218.8 454.3,239.4 486.7,253.2 519.2,163.6 551.6,176.2 584.0,225.7 616.5,232.6 648.9,252.1 681.4,263.6 713.8,241.8 746.2,252.1 778.7,245.2 811.1,214.2 843.6,233.7 876.0,282.0"/>
 <line x1="65" y1="315" x2="87" y2="315" stroke="#2563eb" stroke-width="3"/>
 <text x="94" y="319" font-size="12" fill="#374151">Views</text>
-<polyline fill="none" stroke="#16a34a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" points="65.0,262.5 98.8,259.0 132.6,273.9 166.4,261.3 200.2,272.8 234.0,272.8 267.8,267.1 301.5,268.2 335.3,270.5 369.1,267.1 402.9,252.1 436.7,262.5 470.5,268.2 504.3,269.4 538.1,256.7 571.9,246.3 605.7,264.8 639.5,260.1 673.2,270.5 707.0,273.9 740.8,268.2 774.6,265.9 808.4,261.3 842.2,282.0 876.0,282.0"/>
+<polyline fill="none" stroke="#16a34a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" points="65.0,262.5 97.4,259.0 129.9,273.9 162.3,261.3 194.8,272.8 227.2,272.8 259.6,267.1 292.1,268.2 324.5,270.5 357.0,267.1 389.4,252.1 421.8,262.5 454.3,268.2 486.7,269.4 519.2,256.7 551.6,246.3 584.0,264.8 616.5,260.1 648.9,270.5 681.4,273.9 713.8,268.2 746.2,265.9 778.7,261.3 811.1,249.8 843.6,259.0 876.0,282.0"/>
 <line x1="255" y1="315" x2="277" y2="315" stroke="#16a34a" stroke-width="3"/>
 <text x="284" y="319" font-size="12" fill="#374151">Unique visitors</text>
 <text x="65.0" y="300" font-size="10" text-anchor="middle" fill="#6b7280">11-10</text>
-<text x="200.2" y="300" font-size="10" text-anchor="middle" fill="#6b7280">11-14</text>
-<text x="335.3" y="300" font-size="10" text-anchor="middle" fill="#6b7280">11-18</text>
-<text x="470.5" y="300" font-size="10" text-anchor="middle" fill="#6b7280">11-22</text>
-<text x="605.7" y="300" font-size="10" text-anchor="middle" fill="#6b7280">11-26</text>
-<text x="740.8" y="300" font-size="10" text-anchor="middle" fill="#6b7280">11-30</text>
-<text x="876.0" y="300" font-size="10" text-anchor="middle" fill="#6b7280">12-04</text>
+<text x="194.8" y="300" font-size="10" text-anchor="middle" fill="#6b7280">11-14</text>
+<text x="324.5" y="300" font-size="10" text-anchor="middle" fill="#6b7280">11-18</text>
+<text x="454.3" y="300" font-size="10" text-anchor="middle" fill="#6b7280">11-22</text>
+<text x="584.0" y="300" font-size="10" text-anchor="middle" fill="#6b7280">11-26</text>
+<text x="713.8" y="300" font-size="10" text-anchor="middle" fill="#6b7280">11-30</text>
+<text x="843.6" y="300" font-size="10" text-anchor="middle" fill="#6b7280">12-04</text>
 </svg>
