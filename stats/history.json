@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T12:12:12.605331+00:00",
+  "updated_at": "2026-12-06T12:08:44.893478+00:00",
   "days": [
     {
       "date": "2026-11-10",
@@ -164,13 +164,21 @@
     {
       "date": "2026-12-05",
       "downloads": 204,
+      "views": 44,
+      "uniques": 22,
+      "download_total": 3996
+    },
+    {
+      "date": "2026-12-06",
+      "downloads": 50,
       "views": 0,
       "uniques": 0,
-      "download_total": 3996
+      "download_total": 4111
     }
   ],
   "release_downloads": {
-    "hongguotv-v2.1.3": 349,
+    "hongguotv-v2.2.0": 65,
+    "hongguotv-v2.1.3": 397,
     "hongguotv-v2.1.2": 281,
     "hongguotv-v2.1.1": 148,
     "hongguotv-v2.1.0": 327,
@@ -181,7 +189,7 @@
     "hongguotv-v1.1.50": 290,
     "hongguotv-v1.1.49": 809,
     "hongguotv-v1.1.48": 46,
-    "hongguotv-v1.1.47": 348,
+    "hongguotv-v1.1.47": 350,
     "hongguotv-v1.1.46": 234,
     "hongguotv-v1.1.45": 87,
     "hongguotv-v1.1.44": 9,
@@ -220,9 +228,15 @@
   },
   "release_rows": [
     {
+      "tag": "hongguotv-v2.2.0",
+      "name": "红果TV正式版 2.2.0",
+      "downloads": 65,
+      "published_at": "2026-12-06T01:59:32Z"
+    },
+    {
       "tag": "hongguotv-v2.1.3",
       "name": "红果TV正式版 2.1.3",
-      "downloads": 349,
+      "downloads": 397,
       "published_at": "2026-12-03T04:28:07Z"
     },
     {
@@ -288,7 +302,7 @@
     {
       "tag": "hongguotv-v1.1.47",
       "name": "红果TV正式版 1.1.47",
-      "downloads": 348,
+      "downloads": 350,
       "published_at": "2026-11-16T13:51:54Z"
     },
     {
