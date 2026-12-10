@@ -10,13 +10,14 @@
 <text x="55" y="228.5" font-size="11" text-anchor="end" fill="#6b7280">75</text>
 <line x1="65" y1="282.0" x2="876" y2="282.0" stroke="#e5e7eb"/>
 <text x="55" y="286.0" font-size="11" text-anchor="end" fill="#6b7280">0</text>
-<polyline fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" points="65.0,282.0 93.0,282.0 120.9,282.0 148.9,282.0 176.9,282.0 204.8,282.0 232.8,282.0 260.8,282.0 288.7,282.0 316.7,282.0 344.7,282.0 372.6,282.0 400.6,282.0 428.6,282.0 456.5,282.0 484.5,222.2 512.4,271.3 540.4,195.4 568.4,221.4 596.3,213.8 624.3,252.1 652.3,218.4 680.2,282.0 708.2,149.4 736.2,265.1 764.1,125.6 792.1,243.7 820.1,223.7 848.0,252.9 876.0,267.4"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" points="65.0,282.0 92.0,282.0 119.1,282.0 146.1,282.0 173.1,282.0 200.2,282.0 227.2,282.0 254.2,282.0 281.3,282.0 308.3,282.0 335.3,282.0 362.4,282.0 389.4,282.0 416.4,282.0 443.5,282.0 470.5,222.2 497.5,271.3 524.6,195.4 551.6,221.4 578.6,213.8 605.7,252.1 632.7,218.4 659.7,282.0 686.8,149.4 713.8,265.1 740.8,125.6 767.9,243.7 794.9,223.7 821.9,252.9 849.0,267.4 876.0,257.5"/>
 <line x1="65" y1="315" x2="87" y2="315" stroke="#2563eb" stroke-width="3"/>
 <text x="94" y="319" font-size="12" fill="#374151">Daily downloads</text>
 <text x="65.0" y="300" font-size="10" text-anchor="middle" fill="#6b7280">11-10</text>
-<text x="204.8" y="300" font-size="10" text-anchor="middle" fill="#6b7280">11-15</text>
-<text x="344.7" y="300" font-size="10" text-anchor="middle" fill="#6b7280">11-20</text>
-<text x="484.5" y="300" font-size="10" text-anchor="middle" fill="#6b7280">11-25</text>
-<text x="624.3" y="300" font-size="10" text-anchor="middle" fill="#6b7280">11-30</text>
-<text x="764.1" y="300" font-size="10" text-anchor="middle" fill="#6b7280">12-05</text>
+<text x="200.2" y="300" font-size="10" text-anchor="middle" fill="#6b7280">11-15</text>
+<text x="335.3" y="300" font-size="10" text-anchor="middle" fill="#6b7280">11-20</text>
+<text x="470.5" y="300" font-size="10" text-anchor="middle" fill="#6b7280">11-25</text>
+<text x="605.7" y="300" font-size="10" text-anchor="middle" fill="#6b7280">11-30</text>
+<text x="740.8" y="300" font-size="10" text-anchor="middle" fill="#6b7280">12-05</text>
+<text x="876.0" y="300" font-size="10" text-anchor="middle" fill="#6b7280">12-10</text>
 </svg>
