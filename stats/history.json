@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T10:01:12.173092+00:00",
+  "updated_at": "2026-12-18T09:48:48.985064+00:00",
   "days": [
     {
       "date": "2026-11-10",
@@ -248,13 +248,20 @@
     {
       "date": "2026-12-17",
       "downloads": 35,
+      "views": 15,
+      "uniques": 7,
+      "download_total": 4700
+    },
+    {
+      "date": "2026-12-18",
+      "downloads": 28,
       "views": 0,
       "uniques": 0,
-      "download_total": 4700
+      "download_total": 4728
     }
   ],
   "release_downloads": {
-    "hongguotv-v2.2.6": 208,
+    "hongguotv-v2.2.6": 236,
     "hongguotv-v2.2.5": 63,
     "hongguotv-v2.2.4": 42,
     "hongguotv-v2.2.3": 15,
@@ -313,7 +320,7 @@
     {
       "tag": "hongguotv-v2.2.6",
       "name": "红果TV正式版 2.2.6",
-      "downloads": 208,
+      "downloads": 236,
       "published_at": "2026-12-13T04:28:29Z"
     },
     {
